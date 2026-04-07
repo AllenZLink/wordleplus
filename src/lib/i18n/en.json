@@ -1,0 +1,49 @@
+{
+  "settings": "settings",
+  "hardMode": "Hard Mode",
+  "hardModeDesc": "Any revealed hints must be used in subsequent guesses",
+  "darkTheme": "Dark Theme",
+  "colorBlindMode": "Color Blind Mode",
+  "colorBlindDesc": "High contrast colors",
+  "gameMode": "Game Mode",
+  "gameModeDesc": "The game mode determines how often the word refreshes",
+  "playHistorical": "Play Historical Game",
+  "playHistoricalDesc": "Play a previous word by pasting in a link or setting the date number",
+  "leaveStar": "Leave a ⭐",
+  "reportBug": "Report a Bug",
+  "language": "Language",
+  "notInWordList": "Not in word list",
+  "copied": "Copied to clipboard",
+  "concede": "Give up",
+  "share": "Share",
+  "word": "Word",
+  "hardModeError": "{pos} letter must be {char}",
+  "hardModeYellowError": "Guess must contain {char}",
+  "hardModeErrorMsg": "Game has already violated hard mode",
+  "praise": ["Genius", "Magnificent", "Impressive", "Splendid", "Great", "Phew"],
+  "modes": {
+    "daily": "Daily",
+    "hourly": "Hourly",
+    "infinite": "Infinite"
+  },
+  "stats": {
+    "title": "statistics",
+    "played": "Played",
+    "lost": "Lost",
+    "winPct": "Win %",
+    "averageGuesses": "Average Guesses",
+    "currentStreak": "Current Streak",
+    "maxStreak": "Max Streak",
+    "guessDistribution": "Guess Distribution"
+  },
+  "tutorial": {
+    "title": "How To Play",
+    "line1": "Guess the Wordle in 6 tries.",
+    "line2": "Each guess must be a valid 5-letter word.",
+    "line3": "The color of the tiles will change to show how close your guess was to the word.",
+    "examples": "Examples",
+    "correct": "W is in the word and in the correct spot.",
+    "present": "I is in the word but in the wrong spot.",
+    "absent": "U is not in the word in any spot."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "settings": "ajustes",
+  "hardMode": "Modo Difícil",
+  "hardModeDesc": "Cualquier pista revelada debe usarse en los siguientes intentos",
+  "darkTheme": "Tema Oscuro",
+  "colorBlindMode": "Modo Daltonismo",
+  "colorBlindDesc": "Colores de alto contraste",
+  "gameMode": "Modo de Juego",
+  "gameModeDesc": "El modo de juego determina con qué frecuencia se actualiza la palabra",
+  "playHistorical": "Jugar Partida Histórica",
+  "playHistoricalDesc": "Juega una palabra anterior pegando un enlace o estableciendo el número de fecha",
+  "leaveStar": "Deja una ⭐",
+  "reportBug": "Reportar un Error",
+  "language": "Idioma",
+  "notInWordList": "No está en la lista de palabras",
+  "notEnoughLetters": "No hay suficientes letras",
+  "copied": "Copiado al portapapeles",
+  "praise": ["Genio", "Magnífico", "Impresionante", "Espléndido", "Genial", "Uff"],
+  "modes": {
+    "daily": "Diario",
+    "hourly": "Por Hora",
+    "infinite": "Infinito"
+  },
+  "stats": {
+    "title": "estadísticas",
+    "played": "Jugadas",
+    "lost": "Perdidas",
+    "averageGuesses": "Promedio de Intentos",
+    "currentStreak": "Racha Actual",
+    "maxStreak": "Racha Máxima",
+    "guessDistribution": "Distribución de Intentos"
+  },
+  "concede": "Rendirse",
+  "share": "Compartir",
+  "word": "Palabra",
+  "hardModeError": "La {pos} letra debe ser {char}",
+  "hardModeYellowError": "El intento debe contener {char}",
+  "hardModeErrorMsg": "El juego ya violó el modo difícil",
+  "tutorial": {
+    "title": "Cómo Jugar",
+    "line1": "Adivina la palabra en 6 intentos.",
+    "line2": "Cada intento debe ser una palabra válida de 5 letras.",
+    "line3": "El color de las baldosas cambiará para mostrar qué tan cerca estuvo tu intento.",
+    "examples": "Ejemplos",
+    "correct": "W está en la palabra y en el lugar correcto.",
+    "present": "I está en la palabra pero en el lugar equivocado.",
+    "absent": "U no está en la palabra en ningún lugar."
+  }
+}

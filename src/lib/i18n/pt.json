@@ -1,0 +1,49 @@
+{
+  "settings": "configurações",
+  "hardMode": "Modo Difícil",
+  "hardModeDesc": "Qualquer dica revelada deve ser usada nos palpites seguintes",
+  "darkTheme": "Tema Escuro",
+  "colorBlindMode": "Modo para Daltônicos",
+  "colorBlindDesc": "Cores de alto contraste",
+  "gameMode": "Modo de Jogo",
+  "gameModeDesc": "O modo de jogo determina com que frequência a palavra é atualizada",
+  "playHistorical": "Jogar Partida Histórica",
+  "playHistoricalDesc": "Jogue uma palavra anterior colando um link ou definindo o número da data",
+  "leaveStar": "Deixe uma ⭐",
+  "reportBug": "Reportar um Erro",
+  "language": "Idioma",
+  "notInWordList": "Não está na lista de palavras",
+  "notEnoughLetters": "Letras insuficientes",
+  "copied": "Copiado para a área de transferência",
+  "praise": ["Gênio", "Magnífico", "Impressionante", "Esplêndido", "Ótimo", "Ufa"],
+  "modes": {
+    "daily": "Diário",
+    "hourly": "Por Hora",
+    "infinite": "Infinito"
+  },
+  "stats": {
+    "title": "estatísticas",
+    "played": "Jogadas",
+    "lost": "Perdidas",
+    "averageGuesses": "Média de Tentativas",
+    "currentStreak": "Sequência Atual",
+    "maxStreak": "Sequência Máxima",
+    "guessDistribution": "Distribuição de Palpites"
+  },
+  "concede": "Desistir",
+  "share": "Compartilhar",
+  "word": "Palavra",
+  "hardModeError": "A {pos} letra deve ser {char}",
+  "hardModeYellowError": "O palpite deve conter {char}",
+  "hardModeErrorMsg": "O jogo já violou o modo difícil",
+  "tutorial": {
+    "title": "Como Jogar",
+    "line1": "Adivinhe a palavra em 6 tentativas.",
+    "line2": "Cada palpite deve ser uma palavra válida de 5 letras.",
+    "line3": "A cor dos blocos mudará para mostrar o quão perto seu palpite estava da palavra.",
+    "examples": "Exemplos",
+    "correct": "W está na palavra e no lugar correto.",
+    "present": "I está na palavra, mas no lugar errado.",
+    "absent": "U não está na palavra em lugar nenhum."
+  }
+}

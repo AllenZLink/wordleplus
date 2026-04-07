@@ -1,0 +1,49 @@
+{
+  "settings": "impostazioni",
+  "hardMode": "Modalità Difficile",
+  "hardModeDesc": "Ogni indizio rivelato deve essere usato nelle congetture successive",
+  "darkTheme": "Tema Scuro",
+  "colorBlindMode": "Modalità Daltonismo",
+  "colorBlindDesc": "Colori ad alto contrasto",
+  "gameMode": "Modalità di Gioco",
+  "gameModeDesc": "La modalità di gioco determina la frequenza di aggiornamento della parola",
+  "playHistorical": "Gioca Partita Storica",
+  "playHistoricalDesc": "Gioca una parola precedente incollando un link o impostando il numero della data",
+  "leaveStar": "Lascia una ⭐",
+  "reportBug": "Segnala un Bug",
+  "language": "Lingua",
+  "notInWordList": "Non in lista",
+  "notEnoughLetters": "Letre insufficienti",
+  "copied": "Copiato negli appunti",
+  "praise": ["Genio", "Magnifico", "Impressionante", "Splendido", "Ottimo", "Ufa"],
+  "modes": {
+    "daily": "Giornaliero",
+    "hourly": "Ogni Ora",
+    "infinite": "Infinito"
+  },
+  "stats": {
+    "title": "statistiche",
+    "played": "Giocate",
+    "lost": "Perse",
+    "averageGuesses": "Media Tentativi",
+    "currentStreak": "Serie Attuale",
+    "maxStreak": "Serie Massima",
+    "guessDistribution": "Distribuzione Tentativi"
+  },
+  "concede": "Arrenditi",
+  "share": "Condividi",
+  "word": "Parola",
+  "hardModeError": "La {pos} lettera deve essere {char}",
+  "hardModeYellowError": "La parola deve contenere {char}",
+  "hardModeErrorMsg": "La partita ha già violato la modalità difficile",
+  "tutorial": {
+    "title": "Come Giocare",
+    "line1": "Indovina la parola in 6 tentativi.",
+    "line2": "Ogni tentativo deve essere una parola valida di 5 lettere.",
+    "line3": "Il colore delle tessere cambierà per mostrare quanto sei andato vicino.",
+    "examples": "Esempi",
+    "correct": "W è nella parola e nel posto giusto.",
+    "present": "I è nella parola ma nel posto sbagliato.",
+    "absent": "U non è nella parola in alcun posto."
+  }
+}
