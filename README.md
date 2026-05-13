@@ -3,7 +3,7 @@
 ---
 A recreation of the popular game Wordle by Josh Wardle (now purchased by the New York Times), with additional modes and features.
 
-**Multilingual Version Hosted on [wordleplus](https://wordleplus.net/).**
+**Multilingual Version Hosted on [wordle+](https://wordleplus.net/).**
 
 This version adds comprehensive multi-language support, allowing you to play Wordle in **English**, **Spanish**, **Portuguese**, and **Italian**.
 
